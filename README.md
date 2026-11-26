@@ -145,3 +145,8 @@ Thanks to everyone who has contributed. Want to help? [Start here](CONTRIBUTING.
 <a href="https://github.com/pierridotite/mobile-agent-testers/graphs/contributors"><img src="https://contrib.rocks/image?repo=pierridotite/mobile-agent-testers" alt="Contributors" /></a>
 
 Made by Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · [Discord](https://discord.gg/WuaCANscr8) · MIT license
+
+## Boom Logistics: Invoice Readiness
+
+This fork runs the web personas against the hosted Invoice Readiness app (Azure Container Apps).
+Run: `gh workflow run agent-testers.yml -f web_personas=all -f web_url=https://boom-invoice-readiness.wonderfulmoss-1d4e1bbe.australiaeast.azurecontainerapps.io -f android_personas=none -f ios_personas=none`
